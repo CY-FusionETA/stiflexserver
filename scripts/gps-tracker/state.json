@@ -3,7 +3,7 @@
   "lastLat": 1.337268,
   "lastLng": 103.70568,
   "sameLocationSince": "2026-12-04 10:32:32",
-  "sameLocationAlertHours": 0,
+  "sameLocationAlertHours": 1,
   "hasMovedToday": true,
   "ssbAlerted": false,
   "wasInSingaporeToday": true,
