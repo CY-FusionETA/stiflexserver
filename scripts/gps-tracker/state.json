@@ -1,12 +1,12 @@
 {
   "date": "2026-12-04",
-  "lastLat": 1.447545,
-  "lastLng": 103.770418,
-  "sameLocationSince": "2026-12-04 18:04:35",
+  "lastLat": 1.485172,
+  "lastLng": 103.748649,
+  "sameLocationSince": "2026-12-04 18:32:36",
   "sameLocationAlertHours": 0,
   "hasMovedToday": true,
   "ssbAlerted": false,
   "wasInSingaporeToday": true,
-  "monitoringDone": false,
+  "monitoringDone": true,
   "forceMonitoring": false
 }
